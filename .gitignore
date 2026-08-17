@@ -1,0 +1,20 @@
+node_modules/
+
+# Estado local: contiene las dos frases semilla BIP-39.
+wallet-state.json
+wallet-state.json.tmp
+wallet-state.*.tmp
+
+# Archivos que podrían contener secretos.
+.env
+.env.*
+*.pem
+*.key
+*mnemonic*
+*seed-phrase*
+*private-key*
+*secret*
+
+# Archivos del sistema/editor.
+.DS_Store
+*.swp

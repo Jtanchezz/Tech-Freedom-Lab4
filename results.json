@@ -1,0 +1,85 @@
+{
+  "network": "Bitcoin Testnet",
+  "timestamp": "2026-08-17T19:26:38.392Z",
+  "electrumServer": "electrum.blockstream.info:60002 (tls)",
+  "walletOrigin": {
+    "address": "tb1q2fnlhfjat340zle2mj88tusgeuatmkfd4rrfe9",
+    "initialBalanceSats": "161887",
+    "initialUtxos": [
+      {
+        "txid": "d726e9ea5d6e03c61dca692ff52b36d9cd6cb895670dcca05fe51087720a932c",
+        "vout": 1,
+        "valueSats": "161887",
+        "valueBTC": "0.00161887",
+        "height": 0,
+        "status": "unconfirmed"
+      }
+    ],
+    "transfers": [
+      {
+        "txid": "d726e9ea5d6e03c61dca692ff52b36d9cd6cb895670dcca05fe51087720a932c",
+        "direction": "incoming",
+        "valueSats": "161887",
+        "height": 0,
+        "status": "unconfirmed",
+        "feeSats": "143",
+        "recipient": "tb1q2fnlhfjat340zle2mj88tusgeuatmkfd4rrfe9"
+      },
+      {
+        "txid": "4b31958f020dc1296c07794f675549a7cf905a5adcb99dc1856a61a609a4431d",
+        "direction": "outgoing",
+        "valueSats": "50000",
+        "height": -1,
+        "status": "unconfirmed",
+        "feeSats": "1833",
+        "recipient": "tb1qqzgpvhferld8nzc22lgjkj7dpuj2nncm9cv6nh"
+      }
+    ]
+  },
+  "walletDestination": {
+    "address": "tb1qqzgpvhferld8nzc22lgjkj7dpuj2nncm9cv6nh",
+    "transfers": [
+      {
+        "txid": "4b31958f020dc1296c07794f675549a7cf905a5adcb99dc1856a61a609a4431d",
+        "direction": "incoming",
+        "valueSats": "50000",
+        "height": -1,
+        "status": "unconfirmed",
+        "feeSats": "1833",
+        "recipient": "tb1qqzgpvhferld8nzc22lgjkj7dpuj2nncm9cv6nh"
+      }
+    ]
+  },
+  "transaction": {
+    "amountSats": "50000",
+    "amountBTC": "0.00050000",
+    "confirmationTargetBlocks": 12,
+    "txid": "4b31958f020dc1296c07794f675549a7cf905a5adcb99dc1856a61a609a4431d",
+    "feeSats": "1833",
+    "status": "Broadcast / unconfirmed"
+  },
+  "finalState": {
+    "originBalanceSats": "110054",
+    "destinationBalanceSats": "50000",
+    "originUtxos": [
+      {
+        "txid": "4b31958f020dc1296c07794f675549a7cf905a5adcb99dc1856a61a609a4431d",
+        "vout": 1,
+        "valueSats": "110054",
+        "valueBTC": "0.00110054",
+        "height": 0,
+        "status": "unconfirmed"
+      }
+    ],
+    "destinationUtxos": [
+      {
+        "txid": "4b31958f020dc1296c07794f675549a7cf905a5adcb99dc1856a61a609a4431d",
+        "vout": 0,
+        "valueSats": "50000",
+        "valueBTC": "0.00050000",
+        "height": 0,
+        "status": "unconfirmed"
+      }
+    ]
+  }
+}
